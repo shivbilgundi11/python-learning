@@ -23,3 +23,5 @@ print(bmw.get_price())
 
 bmw.set_price(600000)
 print(bmw.get_price())
+
+# Encapsulation is nothing but the executing same method with different output in different classes using loop (for).
